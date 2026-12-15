@@ -1,0 +1,32 @@
+# Virtual machine disks and state
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.vbox-prev
+*.sav
+Snapshots/
+
+# Credentials and secrets
+*.kdbx
+*.pfx
+*.p12
+*.key
+*.pem
+.env
+.env.*
+secrets/
+credentials/
+
+# Windows logs and temporary exports
+*.evtx
+*.tmp
+*.bak
+*.log
+
+# Python / editor artifacts
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
