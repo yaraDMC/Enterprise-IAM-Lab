@@ -161,6 +161,10 @@ See `evidence/day-05/`:
 - 44 — SMB share access control.
 - 45 — Authorized Administration folder access.
 - 46 — Unauthorized Technology folder access.
+- 47 — Domain join success dialog.
+- 48 — Client-server connectivity (ping/nslookup).
+- 49 — Domain user iam.testtec login/session.
+- 50 — Account lockout verification (LockedOut: True).
 
 ## 10. Remaining evidence gaps
 
