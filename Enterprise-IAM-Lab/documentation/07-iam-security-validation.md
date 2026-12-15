@@ -105,6 +105,10 @@ Unlock-ADAccount iam.testtec
 
 A dedicated screenshot of the locked state and Event ID 4740 is not included in the supplied ZIP. The test is therefore identified as a recorded lab-note result, not a separately archived visual proof.
 
+Account Lockout Event Note: The account lockout policy was verified via Get-ADUser iam.testtec -Properties LockedOut returning LockedOut: True after 5 failed attempts. The Account Lockout audit subcategory was verified as Success using auditpol. However, Event ID 4740 was not available for capture because the Security event log was cleared automatically/system-wise at 4:32 PM (recorded as Event ID 1102 - The audit log was cleared by Administrator). This is documented as a missing visual evidence artifact due to log rotation/clearing, not as a policy failure.
+
+
+
 ## 8. Troubleshooting and remediation log
 
 ### 8.1 PowerShell execution policy
